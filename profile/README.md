@@ -1,4 +1,4 @@
-# Devis Sans Oublie
+# Devis Sans Oubli
 
 **Vos devis relancés, sans y penser.** Un petit outil qui s'installe dans le Gmail et le Google Sheets des artisans du bâtiment d'Île-de-France : rien de nouveau à apprendre, tout tourne dans votre compte, avec vos textes et votre signature.
 
